@@ -1,0 +1,166 @@
+{
+  "ideas": [
+    {
+      "slug": "claude-code-central-permission-hook-analyzer",
+      "name": "Claude Code Central Permission Hook Analyzer",
+      "date": "2026-02-23",
+      "overall_score": 7.0,
+      "recommendation": "Go",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 6,
+        "innovation": 5,
+        "market_opportunity": 7,
+        "revenue_potential": 7,
+        "scalability": 8,
+        "competitive_advantage": 5,
+        "market_timing": 9,
+        "differentiation": 7
+      }
+    },
+    {
+      "slug": "elasticsearch-observability-cost-optimization-service",
+      "name": "Elasticsearch Observability Cost Optimization as a Service",
+      "date": "2026-02-18",
+      "overall_score": 6.8,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 6,
+        "innovation": 4,
+        "market_opportunity": 7,
+        "revenue_potential": 8,
+        "scalability": 7,
+        "competitive_advantage": 6,
+        "market_timing": 8,
+        "differentiation": 6
+      }
+    },
+    {
+      "slug": "secure-edge-on-prem-cloud-in-a-box",
+      "name": "Secure Edge / On-Prem Cloud in a Box",
+      "date": "2026-02-18",
+      "overall_score": 6.7,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 8,
+        "complexity": 4,
+        "innovation": 6,
+        "market_opportunity": 8,
+        "revenue_potential": 7,
+        "scalability": 7,
+        "competitive_advantage": 5,
+        "market_timing": 9,
+        "differentiation": 6
+      }
+    },
+    {
+      "slug": "ai-for-devops-workflows",
+      "name": "AI for DevOps Workflows",
+      "date": "2026-02-18",
+      "overall_score": 6.6,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 8,
+        "complexity": 4,
+        "innovation": 5,
+        "market_opportunity": 8,
+        "revenue_potential": 7,
+        "scalability": 8,
+        "competitive_advantage": 5,
+        "market_timing": 8,
+        "differentiation": 6
+      }
+    },
+    {
+      "slug": "self-service-whitelisting-frontdoor-waf",
+      "name": "Self-Service Whitelisting for Front Door WAF",
+      "date": "2026-02-18",
+      "overall_score": 6.6,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 7,
+        "innovation": 3,
+        "market_opportunity": 5,
+        "revenue_potential": 6,
+        "scalability": 7,
+        "competitive_advantage": 7,
+        "market_timing": 8,
+        "differentiation": 7
+      }
+    },
+    {
+      "slug": "pki-certificate-lifecycle-ui",
+      "name": "PKI / Certificate Lifecycle Management UI",
+      "date": "2026-02-18",
+      "overall_score": 6.4,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 6,
+        "innovation": 4,
+        "market_opportunity": 7,
+        "revenue_potential": 7,
+        "scalability": 6,
+        "competitive_advantage": 5,
+        "market_timing": 8,
+        "differentiation": 6
+      }
+    },
+    {
+      "slug": "python-powered-backend-service-for-roblox-devs",
+      "name": "Python-Powered Backend Service for Roblox Devs",
+      "date": "2026-02-18",
+      "overall_score": 6.4,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 5,
+        "innovation": 4,
+        "market_opportunity": 7,
+        "revenue_potential": 6,
+        "scalability": 7,
+        "competitive_advantage": 5,
+        "market_timing": 8,
+        "differentiation": 7
+      }
+    },
+    {
+      "slug": "gitops-iac-governance-platform",
+      "name": "GitOps / IaC Governance Platform",
+      "date": "2026-02-18",
+      "overall_score": 6.3,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 8,
+        "complexity": 4,
+        "innovation": 5,
+        "market_opportunity": 8,
+        "revenue_potential": 8,
+        "scalability": 8,
+        "competitive_advantage": 4,
+        "market_timing": 7,
+        "differentiation": 5
+      }
+    },
+    {
+      "slug": "ai-powered-automated-document-scanner-manager-ios",
+      "name": "AI-Powered Automated Document Scanner/Manager (iOS)",
+      "date": "2026-02-18",
+      "overall_score": 6.2,
+      "recommendation": "Pivot",
+      "scores": {
+        "technical_feasibility": 9,
+        "complexity": 5,
+        "innovation": 4,
+        "market_opportunity": 7,
+        "revenue_potential": 6,
+        "scalability": 7,
+        "competitive_advantage": 4,
+        "market_timing": 8,
+        "differentiation": 6
+      }
+    }
+  ]
+}
